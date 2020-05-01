@@ -1,1 +1,2 @@
-Welcome to the MC1-Amygdala wiki!
+## Use Git Clone
+`git clone https://github.com/Ajisaputrars/MC1-Amygdala.git`
